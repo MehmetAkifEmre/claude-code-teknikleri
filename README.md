@@ -1,13 +1,18 @@
 # Claude Code ile etkili yazılım geliştirme teknikleri
 
 **Yazar:** [Mehmet Akif Emre](https://github.com/MehmetAkifEmre)
-**[▶ Sunumu aç](https://mehmetakifemre.github.io/claude-code-teknikleri/)** · **© 2026 Mehmet Akif Emre. Tüm hakları saklıdır.** Kullanım koşulları için [LICENSE](LICENSE) dosyasına bakın.
+**[▶ Sunumu aç](https://mehmetakifemre.github.io/claude-code-teknikleri/)** · **[▶ Open in English](https://mehmetakifemre.github.io/claude-code-teknikleri/en/)** · **© 2026 Mehmet Akif Emre. Tüm hakları saklıdır.** Kullanım koşulları için [LICENSE](LICENSE) dosyasına bakın.
 
 Claude Code'u anlatan, tek dosyalık interaktif bir HTML sunumu: model seçimi, effort, izin modları, `/goal` · `/loop` · `/schedule`, bağlam yönetimi, CLAUDE.md · Skill · MCP · Hook ve ajan orkestrasyonu. 11 slayt, piksel maskotlar ve adım adım animasyonlar içerir.
 
-## ▶ [Sunumu aç](https://mehmetakifemre.github.io/claude-code-teknikleri/)
+## ▶ Sunumu aç / Open the presentation
 
-Hiçbir şey indirmeden tarayıcıda açılır: **<https://mehmetakifemre.github.io/claude-code-teknikleri/>**
+Hiçbir şey indirmeden tarayıcıda açılır / Opens in the browser, nothing to download:
+
+- 🇹🇷 **Türkçe:** <https://mehmetakifemre.github.io/claude-code-teknikleri/>
+- 🇬🇧 **English:** <https://mehmetakifemre.github.io/claude-code-teknikleri/en/>
+
+Sunumun sol altındaki **TR · EN** bağlantısıyla diller arasında geçebilirsiniz. / Use the **TR · EN** link at the bottom left to switch language.
 
 ## Kontroller
 
