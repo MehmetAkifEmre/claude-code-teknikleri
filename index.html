@@ -1877,6 +1877,8 @@ console.log('%cClaude Code Teknikleri · © 2026 Mehmet Akif Emre · https://git
       follow(1000);
     };
     window.addEventListener('resize', function(){ if (st.visible) follow(300); });
+    // Başlık yerine oturunca ipin ucunu kesin konuma bağla
+    document.getElementById('fcTitle').addEventListener('transitionend', function(){ if (st.visible) drawLine(); });
     // Web yazı tipi sonradan yüklenince başlık genişler: ipi yeni yerine yeniden bağla
     if (document.fonts) { document.fonts.addEventListener('loadingdone', function(){ if (st.visible) follow(300); }); document.fonts.ready.then(function(){ if (st.visible) follow(300); }); }
   })();
